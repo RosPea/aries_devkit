@@ -22,4 +22,4 @@ else
     echo "Disk Space: ${FREE_DISK} GB free."
 fi
 
-echo "Check Complete"
+echo "Check Complete"# Script optimization completed
